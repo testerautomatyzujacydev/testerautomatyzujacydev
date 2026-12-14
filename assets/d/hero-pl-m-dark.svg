@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 820" width="600" height="820" role="img" aria-labelledby="t">
+  <title id="t">Grzegorz Grabowski, tester automatyzujący. AI Tester Lab. Testy Playwright, którym możesz ufać. Pisane z agentami AI. Symulacja w pętli: npx playwright test daje 3 failed (zły selektor, brak oczekiwania, sztywne czekanie), agent AI w Claude Code naprawia testy, ponowny przebieg daje 4 passed.</title>
+  <style>
+    .d1{stroke-dasharray:1;animation:draw .6s ease-out .1s both}
+    .d2{stroke-dasharray:1;animation:draw .6s ease-out .45s both}
+    .sp{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.2,1.4,.4,1) .9s both}
+    .ring{opacity:0;transform-box:fill-box;transform-origin:center;animation:ring 3.4s cubic-bezier(.2,.6,.3,1) .6s infinite}
+    .r2{animation-delay:2.3s}
+    .breath{animation:breath 6s ease-in-out infinite}
+    .bl{animation:blink 1.05s steps(1) infinite}
+    .sh{animation-name:shim;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+    @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    @keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+    @keyframes ring{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.35)}}
+    @keyframes breath{0%,100%{opacity:1}50%{opacity:.62}}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+    @keyframes shim{0%,100%{stroke-opacity:.05}50%{stroke-opacity:.6}}
+    .ln,.bd{animation-duration:17s;animation-iteration-count:infinite;animation-timing-function:linear;animation-fill-mode:both}
+    .f,.x{opacity:0}
+    .scan{animation:sc 17s linear infinite both}
+    .scroll{animation:ksc 17s linear infinite both}
+    @keyframes k0{0%,12.35%{opacity:0}14.12%,37.06%{opacity:1}38.53%,100%{opacity:0}}
+    @keyframes k1{0%,87.06%{opacity:0}88.82%,98.24%{opacity:1}99.71%,100%{opacity:0}}
+    @keyframes k2{0%,0.59%{opacity:0;clip-path:inset(0 100% 0 0)}0.71%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(21,end)}4.29%,37.06%{opacity:1;clip-path:inset(0 0 0 0)}38.53%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+    @keyframes k3{0%,4.71%{opacity:0;transform:translateX(-8px)}6.18%,37.06%{opacity:1;transform:none}38.53%,100%{opacity:0;transform:none}}
+    @keyframes k4{0%,6.47%{opacity:0;transform:translateX(-8px)}7.94%,37.06%{opacity:1;transform:none}38.53%,100%{opacity:0;transform:none}}
+    @keyframes k5{0%,8.24%{opacity:0;transform:translateX(-8px)}9.71%,37.06%{opacity:1;transform:none}38.53%,100%{opacity:0;transform:none}}
+    @keyframes k6{0%,10.00%{opacity:0;transform:translateX(-8px)}11.47%,37.06%{opacity:1;transform:none}38.53%,100%{opacity:0;transform:none}}
+    @keyframes k7{0%,12.35%{opacity:0;transform:translateX(-8px)}13.82%,37.06%{opacity:1;transform:none}38.53%,100%{opacity:0;transform:none}}
+    @keyframes k8{0%,38.82%{opacity:0;clip-path:inset(0 100% 0 0)}38.94%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(25,end)}43.24%,73.53%{opacity:1;clip-path:inset(0 0 0 0)}75.00%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+    @keyframes k9{0%,42.94%{opacity:0;transform:translateX(-8px)}44.41%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k10{0%,44.71%{opacity:0;transform:translateX(-8px)}46.18%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k11{0%,46.47%{opacity:0;transform:translateX(-8px)}47.94%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k12{0%,48.24%{opacity:0;transform:translateX(-8px)}49.71%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k13{0%,50.00%{opacity:0;transform:translateX(-8px)}51.47%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k14{0%,51.76%{opacity:0;transform:translateX(-8px)}53.24%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k15{0%,53.53%{opacity:0;transform:translateX(-8px)}55.00%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k16{0%,55.29%{opacity:0;transform:translateX(-8px)}56.76%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k17{0%,57.06%{opacity:0;transform:translateX(-8px)}58.53%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k18{0%,58.82%{opacity:0;transform:translateX(-8px)}60.29%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k19{0%,60.59%{opacity:0;transform:translateX(-8px)}62.06%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k20{0%,62.35%{opacity:0;transform:translateX(-8px)}63.82%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k21{0%,64.12%{opacity:0;transform:translateX(-8px)}65.59%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k22{0%,65.88%{opacity:0;transform:translateX(-8px)}67.35%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k23{0%,67.65%{opacity:0;transform:translateX(-8px)}69.12%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes k24{0%,69.41%{opacity:0;transform:translateX(-8px)}70.88%,73.53%{opacity:1;transform:none}75.00%,100%{opacity:0;transform:none}}
+    @keyframes ksc{0%{transform:translateY(0)}52.82%{transform:translateY(0px)}54.00%{transform:translateY(-44px)}54.59%{transform:translateY(-44px)}55.76%{transform:translateY(-88px)}56.35%{transform:translateY(-88px)}57.53%{transform:translateY(-132px)}58.12%{transform:translateY(-132px)}59.29%{transform:translateY(-176px)}59.88%{transform:translateY(-176px)}61.06%{transform:translateY(-220px)}61.65%{transform:translateY(-220px)}62.82%{transform:translateY(-264px)}63.41%{transform:translateY(-264px)}64.59%{transform:translateY(-308px)}65.18%{transform:translateY(-308px)}66.35%{transform:translateY(-352px)}66.94%{transform:translateY(-352px)}68.12%{transform:translateY(-396px)}68.71%{transform:translateY(-396px)}69.88%{transform:translateY(-440px)}100%{transform:translateY(-440px)}}
+    @keyframes sc{0%,40.59%{opacity:0;transform:translateY(406px)}41.76%{opacity:1;transform:translateY(406px)}71.76%{opacity:1;transform:translateY(746px)}73.53%,100%{opacity:0;transform:translateY(746px)}}
+    @keyframes k25{0%,75.29%{opacity:0;clip-path:inset(0 100% 0 0)}75.41%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(21,end)}79.00%,98.24%{opacity:1;clip-path:inset(0 0 0 0)}99.71%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+    @keyframes k26{0%,79.41%{opacity:0;transform:translateX(-8px)}80.88%,98.24%{opacity:1;transform:none}99.71%,100%{opacity:0;transform:none}}
+    @keyframes k27{0%,81.18%{opacity:0;transform:translateX(-8px)}82.65%,98.24%{opacity:1;transform:none}99.71%,100%{opacity:0;transform:none}}
+    @keyframes k28{0%,82.94%{opacity:0;transform:translateX(-8px)}84.41%,98.24%{opacity:1;transform:none}99.71%,100%{opacity:0;transform:none}}
+    @keyframes k29{0%,84.71%{opacity:0;transform:translateX(-8px)}86.18%,98.24%{opacity:1;transform:none}99.71%,100%{opacity:0;transform:none}}
+    @keyframes k30{0%,87.06%{opacity:0;transform:translateX(-8px)}88.53%,98.24%{opacity:1;transform:none}99.71%,100%{opacity:0;transform:none}}
+    @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+  </style>
+  <defs>
+    <radialGradient id="glow"><stop offset="0" stop-color="#10B981" stop-opacity="0.34"/><stop offset=".55" stop-color="#10B981" stop-opacity="0.102"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34D999" stop-opacity="0"/><stop offset="1" stop-color="#34D999" stop-opacity="0.26"/></linearGradient>
+    <clipPath id="card"><rect width="600" height="9999" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+  <rect width="600" height="820" fill="#080808"/>
+  <circle cx="72" cy="76" r="76" fill="url(#glow)" class="breath"/>
+  <path d="M112.9,52.4 L112.9,99.6 L72,123.2 L31.1,99.6 L31.1,52.4 L72,28.8 Z" fill="none" stroke="#3F4642" stroke-width="1" stroke-dasharray="3 5"/>
+  <path d="M106.6,56 L106.6,96 L72,116 L37.4,96 L37.4,56 L72,36 Z" fill="none" stroke="#10B981" stroke-width="1.5" class="ring"/>
+  <path d="M106.6,56 L106.6,96 L72,116 L37.4,96 L37.4,56 L72,36 Z" fill="none" stroke="#10B981" stroke-width="1.5" class="ring r2"/>
+  <path d="M106.6,56 L106.6,96 L72,116 L37.4,96 L37.4,56 L72,36 Z" fill="#171B19" stroke="#10B981" stroke-width="2" stroke-opacity=".8"/>
+  <g transform="translate(47 51.2) scale(0.1953)">
+    <path d="M23 76 L81 134 L23 192" fill="none" stroke="#10B981" stroke-width="30" stroke-linejoin="miter" pathLength="1" class="d1"/>
+    <path d="M101 196 H129 L187 138" fill="none" stroke="#10B981" stroke-width="30" stroke-linejoin="miter" pathLength="1" class="d2"/>
+    <path d="M201 58 Q201 96 233 96 Q201 96 201 134 Q201 96 169 96 Q201 96 201 58 Z" fill="#34D999" class="sp"/>
+  </g>
+  <text x="135" y="47" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#10B981">AI Tester Lab</text>
+  <text x="134" y="88" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#F5F4F4">Grzegorz Grabowski</text>
+  <text x="135" y="125" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="600" fill="#10B981">tester automatyzujący</text>
+  <text x="32" y="204" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.4" fill="#F5F4F4">Testy Playwright,</text>
+  <text x="32" y="262" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.4" fill="#F5F4F4">którym możesz ufać.</text>
+  <text x="34" y="318" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="600" fill="#10B981"><tspan fill="#34D999" font-weight="700">&gt;</tspan> pisane z agentami AI</text>
+  <rect class="bl" x="434" y="294" width="9.9" height="29.4" fill="#34D999"/>
+  <rect x="20.5" y="350.5" width="559" height="403" rx="6" fill="#111413" stroke="#242A27"/>
+  <rect x="21" y="351" width="558" height="51" rx="5" fill="#171B19"/><rect x="21" y="396" width="558" height="6" fill="#171B19"/>
+  <line x1="20" y1="402.5" x2="580" y2="402.5" stroke="#242A27"/>
+  <circle cx="40" cy="376" r="5.5" fill="#B95910"/><circle cx="58" cy="376" r="5.5" fill="#FFB600"/><circle cx="76" cy="376" r="5.5" fill="#10B981"/>
+  <text x="324" y="385.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" text-anchor="middle" fill="#A1A1AA">profil.spec.ts · DEMO</text>
+  <g class="bd f" style="animation-name:k0"><rect x="21" y="351" width="558" height="402" rx="6" fill="none" stroke="#E06C75" stroke-width="2"/></g>
+  <g class="bd p" style="animation-name:k1"><rect x="21" y="351" width="558" height="402" rx="6" fill="none" stroke="#10B981" stroke-width="2"/></g>
+  <g class="ln f" style="animation-name:k2"><text x="48" y="450.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981">$</tspan> npx playwright test</text></g>
+  <g class="ln f" style="animation-name:k3"><text x="48" y="494.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#34D999" font-weight="700">✓</tspan> profil</text></g>
+  <g class="ln f" style="animation-name:k4"><text x="48" y="538.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">✗</tspan> logowanie: zły selektor</text></g>
+  <g class="ln f" style="animation-name:k5"><text x="48" y="582.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">✗</tspan> zapis: brak oczekiwania</text></g>
+  <g class="ln f" style="animation-name:k6"><text x="48" y="626.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">✗</tspan> koszyk: sztywne czekanie</text></g>
+  <g class="ln f" style="animation-name:k7"><rect x="48" y="699.3" width="291.2" height="10.6" rx="5.3" fill="#E06C75"/><rect x="48" y="699.3" width="72.8" height="10.6" rx="5.3" fill="#10B981"/><rect x="364.4" y="683.6" width="187.6" height="42" rx="4" fill="#E06C75"/>
+  <circle cx="386.8" cy="704.6" r="6.7" fill="#080808"/>
+  <text x="402.2" y="714.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#080808">3 failed</text></g>
+  <g class="ln x" style="animation-name:k8"><text x="48" y="450.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981">$</tspan> claude &quot;napraw 3 testy&quot;</text></g>
+  <clipPath id="dv"><rect x="20" y="467.8" width="560" height="260.5"/></clipPath>
+  <g clip-path="url(#dv)"><g class="scroll">
+  <g class="ln x" style="animation-name:k9"><rect x="26" y="467.8" width="548" height="40.5" fill="#E06C75" fill-opacity="0.12"/><text x="48" y="494.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">-</tspan><tspan x="81.6" fill="#A1A1AA">await page</tspan></text></g>
+  <g class="ln x" style="animation-name:k10"><rect x="26" y="511.8" width="548" height="40.5" fill="#E06C75" fill-opacity="0.12"/><text x="48" y="538.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">-</tspan><tspan x="115.2" fill="#A1A1AA">.locator('#btn-42')</tspan></text></g>
+  <g class="ln x" style="animation-name:k11"><rect x="26" y="555.8" width="548" height="40.5" fill="#E06C75" fill-opacity="0.12"/><text x="48" y="582.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">-</tspan><tspan x="115.2" fill="#A1A1AA">.click();</tspan></text></g>
+  <g class="ln x" style="animation-name:k12"><rect x="26" y="599.8" width="548" height="40.5" fill="#10B981" fill-opacity="0.14"/><text x="48" y="626.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981" font-weight="700">+</tspan><tspan x="81.6" fill="#F5F4F4">await page</tspan></text></g>
+  <g class="ln x" style="animation-name:k13"><rect x="26" y="643.8" width="548" height="40.5" fill="#10B981" fill-opacity="0.14"/><text x="48" y="670.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981" font-weight="700">+</tspan><tspan x="115.2" fill="#F5F4F4">.getByRole('button', {</tspan></text></g>
+  <g class="ln x" style="animation-name:k14"><rect x="26" y="687.8" width="548" height="40.5" fill="#10B981" fill-opacity="0.14"/><text x="48" y="714.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981" font-weight="700">+</tspan><tspan x="148.8" fill="#F5F4F4">name: 'Zapisz',</tspan></text></g>
+  <g class="ln x" style="animation-name:k15"><rect x="26" y="731.8" width="548" height="40.5" fill="#10B981" fill-opacity="0.14"/><text x="48" y="758.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981" font-weight="700">+</tspan><tspan x="115.2" fill="#F5F4F4">})</tspan></text></g>
+  <g class="ln x" style="animation-name:k16"><rect x="26" y="775.8" width="548" height="40.5" fill="#10B981" fill-opacity="0.14"/><text x="48" y="802.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981" font-weight="700">+</tspan><tspan x="115.2" fill="#F5F4F4">.click();</tspan></text></g>
+  <g class="ln x" style="animation-name:k17"><rect x="26" y="819.8" width="548" height="40.5" fill="#E06C75" fill-opacity="0.12"/><text x="48" y="846.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">-</tspan><tspan x="81.6" fill="#A1A1AA">await page</tspan></text></g>
+  <g class="ln x" style="animation-name:k18"><rect x="26" y="863.8" width="548" height="40.5" fill="#E06C75" fill-opacity="0.12"/><text x="48" y="890.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">-</tspan><tspan x="115.2" fill="#A1A1AA">.waitForTimeout(3000);</tspan></text></g>
+  <g class="ln x" style="animation-name:k19"><rect x="26" y="907.8" width="548" height="40.5" fill="#E06C75" fill-opacity="0.12"/><text x="48" y="934.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">-</tspan><tspan x="81.6" fill="#A1A1AA">expect(await page</tspan></text></g>
+  <g class="ln x" style="animation-name:k20"><rect x="26" y="951.8" width="548" height="40.5" fill="#E06C75" fill-opacity="0.12"/><text x="48" y="978.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">-</tspan><tspan x="115.2" fill="#A1A1AA">.getByText('Zapisano')</tspan></text></g>
+  <g class="ln x" style="animation-name:k21"><rect x="26" y="995.8" width="548" height="40.5" fill="#E06C75" fill-opacity="0.12"/><text x="48" y="1022.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#E06C75" font-weight="700">-</tspan><tspan x="115.2" fill="#A1A1AA">.isVisible()).toBe(true);</tspan></text></g>
+  <g class="ln x" style="animation-name:k22"><rect x="26" y="1039.8" width="548" height="40.5" fill="#10B981" fill-opacity="0.14"/><text x="48" y="1066.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981" font-weight="700">+</tspan><tspan x="81.6" fill="#F5F4F4">await expect(</tspan></text></g>
+  <g class="ln x" style="animation-name:k23"><rect x="26" y="1083.8" width="548" height="40.5" fill="#10B981" fill-opacity="0.14"/><text x="48" y="1110.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981" font-weight="700">+</tspan><tspan x="115.2" fill="#F5F4F4">page.getByText('Zapisano')</tspan></text></g>
+  <g class="ln x" style="animation-name:k24"><rect x="26" y="1127.8" width="548" height="40.5" fill="#10B981" fill-opacity="0.14"/><text x="48" y="1154.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981" font-weight="700">+</tspan><tspan x="81.6" fill="#F5F4F4">).toBeVisible();</tspan></text></g>
+  </g></g>
+  <g class="scan x"><rect x="26" y="-34" width="548" height="34" fill="url(#beam)"/><rect x="26" y="-1" width="548" height="2" fill="#34D999"/></g>
+  <g class="ln p" style="animation-name:k25"><text x="48" y="450.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#10B981">$</tspan> npx playwright test</text></g>
+  <g class="ln p" style="animation-name:k26"><text x="48" y="494.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#34D999" font-weight="700">✓</tspan> profil</text></g>
+  <g class="ln p" style="animation-name:k27"><text x="48" y="538.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#34D999" font-weight="700">✓</tspan> logowanie</text></g>
+  <g class="ln p" style="animation-name:k28"><text x="48" y="582.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#34D999" font-weight="700">✓</tspan> zapis</text></g>
+  <g class="ln p" style="animation-name:k29"><text x="48" y="626.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#F5F4F4"><tspan fill="#34D999" font-weight="700">✓</tspan> koszyk</text></g>
+  <g class="ln p" style="animation-name:k30"><rect x="48" y="699.3" width="291.2" height="10.6" rx="5.3" fill="#10B981"/><rect x="364.4" y="683.6" width="187.6" height="42" rx="4" fill="#125148"/>
+  <circle cx="386.8" cy="704.6" r="6.7" fill="#D1FAE5"/>
+  <text x="402.2" y="714.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#D1FAE5">4 passed</text></g>
+  <text x="32" y="796" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" fill="#A1A1AA">aitesterlab.pl</text>
+  </g>
+  <rect x=".5" y=".5" width="599" height="819" rx="6" fill="none" stroke="#242A27"/>
+</svg>
